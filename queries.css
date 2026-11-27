@@ -1,0 +1,147 @@
+@media (max-width:600px) {
+    html{
+        font-size: 50%;
+    }
+    .container{
+        width:90%;
+        display: grid;
+        grid-template-columns: auto;
+        grid-template-rows:auto;
+        row-gap: 20px;
+    }
+    .container-1{
+        width:100%;
+        
+        grid-template-columns: auto;
+        grid-template-rows: auto;
+
+    }
+    .container-2{
+        width: 100%;
+        grid-template-columns: auto;
+          grid-template-rows:auto;
+
+    }
+    .five-star,
+    .platform,
+    .schedule,
+    .social-media,
+    .followers,
+    .audience,
+    .quicker,
+    .ai{
+        grid-column: auto;
+        grid-row: auto;
+         width:90%;
+        margin:0 auto;
+    }
+    .five-star{
+        padding: 20px 0;
+    }
+    .heading-1{
+        font-size: 55px;
+        margin-top: auto;
+    }
+
+    .img-1{
+        margin-left: 30%;
+    }
+    .para-1{
+        font-size: 15px;
+    }
+    .heading-2{
+        width:100%;
+        text-align: left;
+        font-size: 25px;
+    }
+    .platform{
+        height: auto;
+        padding-bottom: 10px;
+    }
+    .heading-3{
+        font-size: 25px;
+    }
+    .img-3{
+        margin-top: 20px;
+        width:60%;
+        height: 65%;
+    }
+    .schedule{
+        height:auto;
+    }
+    .heading-4{
+        width: auto;
+    }
+    .img-4{
+        margin-left:20px;
+        width:90%;
+    }
+    .para-4{
+        font-size: 22px;
+        padding: 5px;
+        text-align: center;
+    }
+    .social-media{
+        height: auto;
+        padding: 5px;
+    }
+    .followers{
+        display: block;
+        padding: 20px 10px 30px 10px;
+        height: auto;
+    }
+    .heading-5{
+        width: 80%;
+        text-align: center;
+        padding-top: 10px;
+        margin-left: 10px;
+    }
+    .img-5{
+        width:50%;
+        height:70%;
+        margin-left: 90px;
+    }
+    .heading-6{
+        font-size: 40px;
+    }
+    .para-6{
+        font-size: 15px;
+        margin-bottom: 10px;
+    }
+    .img-6{
+        width:50%;
+        height: auto;
+    }
+    .audience{
+        height: auto;
+        padding: 10px;
+    }
+    .quicker{
+        width: 90%;
+        height:auto;
+    }
+    .heading-7{
+        width: 80%;
+        margin-left: 30px;
+        margin-top: auto;
+        padding-top: 10px;
+    }
+    .img-7{
+        width: auto;
+        padding-left: 30px;
+    }
+    .ai{
+        width:90%;
+        height:auto;
+    }
+    .heading-8{
+        margin-top:10px;
+        width:80%;
+    }
+    .img-8{
+        width: 50%;
+        height: auto;
+        padding-left: 25px;
+    }
+
+}
